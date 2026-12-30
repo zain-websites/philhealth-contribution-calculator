@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://philhealth-contribution-calculator.pages.dev/sitemap.xml
